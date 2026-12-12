@@ -1,0 +1,146 @@
+2026-12-08 15:19:58.187 +05:30 [INF] Now listening on: https://localhost:7135
+2026-12-08 15:19:58.218 +05:30 [INF] Now listening on: http://localhost:5128
+2026-12-08 15:19:58.299 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 15:19:58.301 +05:30 [INF] Hosting environment: Development
+2026-12-08 15:19:58.302 +05:30 [INF] Content root path: D:\Demo_Project\Demo_Project\StudentApi
+2026-12-08 15:21:35.604 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.html - null null
+2026-12-08 15:21:35.855 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.html - 304 null null 252.7285ms
+2026-12-08 15:21:35.888 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui.css - null null
+2026-12-08 15:21:35.888 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-08 15:21:35.890 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.css - null null
+2026-12-08 15:21:35.890 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-08 15:21:35.891 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-bundle.js - null null
+2026-12-08 15:21:35.891 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.js - null null
+2026-12-08 15:21:35.908 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-standalone-preset.js - 304 null null 18.059ms
+2026-12-08 15:21:35.907 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.css - 304 null null 17.0263ms
+2026-12-08 15:21:35.907 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui.css - 304 null null 19.1949ms
+2026-12-08 15:21:35.900 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 11.9324ms
+2026-12-08 15:21:35.909 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.js - 304 null null 18.0349ms
+2026-12-08 15:21:35.936 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-bundle.js - 304 null null 45.3026ms
+2026-12-08 15:21:35.937 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/_vs/browserLink - null null
+2026-12-08 15:21:36.087 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 149.8957ms
+2026-12-08 15:21:36.130 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - null null
+2026-12-08 15:21:36.139 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.7462ms
+2026-12-08 15:22:48.043 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/api/Students/1 - null null
+2026-12-08 15:22:48.052 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/api/Students/1 - 307 0 null 8.6947ms
+2026-12-08 15:23:15.081 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.html - null null
+2026-12-08 15:23:15.090 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.html - 304 null null 8.4793ms
+2026-12-08 15:23:15.114 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui.css - null null
+2026-12-08 15:23:15.115 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-08 15:23:15.117 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.css - null null
+2026-12-08 15:23:15.117 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-bundle.js - null null
+2026-12-08 15:23:15.117 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-08 15:23:15.117 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.js - null null
+2026-12-08 15:23:15.118 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui.css - 304 null null 3.9968ms
+2026-12-08 15:23:15.123 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.css - 304 null null 6.4528ms
+2026-12-08 15:23:15.124 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 8.9934ms
+2026-12-08 15:23:15.126 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-bundle.js - 304 null null 9.4795ms
+2026-12-08 15:23:15.129 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-standalone-preset.js - 304 null null 12.0895ms
+2026-12-08 15:23:15.132 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.js - 304 null null 14.7895ms
+2026-12-08 15:23:15.135 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/_vs/browserLink - null null
+2026-12-08 15:23:15.161 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 26.2375ms
+2026-12-08 15:23:15.228 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - null null
+2026-12-08 15:23:15.234 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 5.735ms
+2026-12-08 15:23:15.235 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/favicon-32x32.png - null null
+2026-12-08 15:23:15.241 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/favicon-32x32.png - 304 null null 6.3475ms
+2026-12-08 15:23:21.816 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/api/Students/1 - null null
+2026-12-08 15:23:21.820 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/api/Students/1 - 307 0 null 3.3283ms
+2026-12-08 15:23:56.996 +05:30 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-12-08 15:23:57.060 +05:30 [INF] Now listening on: https://localhost:7135
+2026-12-08 15:23:57.062 +05:30 [INF] Now listening on: http://localhost:5128
+2026-12-08 15:23:57.131 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 15:23:57.132 +05:30 [INF] Hosting environment: Development
+2026-12-08 15:23:57.133 +05:30 [INF] Content root path: D:\Demo_Project\Demo_Project\StudentApi
+2026-12-08 15:24:39.544 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.html - null null
+2026-12-08 15:24:39.727 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.html - 304 null null 183.9472ms
+2026-12-08 15:24:39.760 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui.css - null null
+2026-12-08 15:24:39.761 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-08 15:24:39.762 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.css - null null
+2026-12-08 15:24:39.763 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-bundle.js - null null
+2026-12-08 15:24:39.763 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-08 15:24:39.764 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.js - null null
+2026-12-08 15:24:39.775 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 13.8318ms
+2026-12-08 15:24:39.782 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui.css - 304 null null 21.8001ms
+2026-12-08 15:24:39.782 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.css - 304 null null 19.3893ms
+2026-12-08 15:24:39.786 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.js - 304 null null 22.5978ms
+2026-12-08 15:24:39.786 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-standalone-preset.js - 304 null null 22.9531ms
+2026-12-08 15:24:39.800 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/_vs/browserLink - null null
+2026-12-08 15:24:39.805 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-bundle.js - 304 null null 42.1327ms
+2026-12-08 15:24:39.860 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 59.9973ms
+2026-12-08 15:24:39.905 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - null null
+2026-12-08 15:24:39.914 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.4898ms
+2026-12-08 15:24:54.929 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/api/Students/1 - null null
+2026-12-08 15:24:54.941 +05:30 [INF] Executing endpoint 'StudentApi.Controllers.StudentsController.GetStudentById (StudentApi)'
+2026-12-08 15:24:54.973 +05:30 [INF] Route matched with {action = "GetStudentById", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStudentById(Int32) on controller StudentApi.Controllers.StudentsController (StudentApi).
+2026-12-08 15:24:54.992 +05:30 [INF] Student with ID 1 was successfully retrieved.
+2026-12-08 15:24:55.005 +05:30 [INF] Executing OkObjectResult, writing value of type 'StudentApi.Models.Student'.
+2026-12-08 15:24:55.025 +05:30 [INF] Executed action StudentApi.Controllers.StudentsController.GetStudentById (StudentApi) in 43.1096ms
+2026-12-08 15:24:55.027 +05:30 [INF] Executed endpoint 'StudentApi.Controllers.StudentsController.GetStudentById (StudentApi)'
+2026-12-08 15:24:55.028 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/api/Students/1 - 200 null application/json; charset=utf-8 98.6622ms
+2026-12-08 15:25:19.043 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/api/Students/99 - null null
+2026-12-08 15:25:19.046 +05:30 [INF] Executing endpoint 'StudentApi.Controllers.StudentsController.GetStudentById (StudentApi)'
+2026-12-08 15:25:19.048 +05:30 [INF] Route matched with {action = "GetStudentById", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetStudentById(Int32) on controller StudentApi.Controllers.StudentsController (StudentApi).
+2026-12-08 15:25:19.050 +05:30 [WRN] Student with ID 99 was not found.
+2026-12-08 15:25:19.054 +05:30 [INF] Executing NotFoundObjectResult, writing value of type 'System.String'.
+2026-12-08 15:25:19.056 +05:30 [INF] Executed action StudentApi.Controllers.StudentsController.GetStudentById (StudentApi) in 6.2515ms
+2026-12-08 15:25:19.057 +05:30 [INF] Executed endpoint 'StudentApi.Controllers.StudentsController.GetStudentById (StudentApi)'
+2026-12-08 15:25:19.058 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/api/Students/99 - 404 null text/plain; charset=utf-8 14.85ms
+2026-12-08 15:41:26.411 +05:30 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-12-08 15:41:26.476 +05:30 [INF] Now listening on: https://localhost:7135
+2026-12-08 15:41:26.478 +05:30 [INF] Now listening on: http://localhost:5128
+2026-12-08 15:41:26.551 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 15:41:26.553 +05:30 [INF] Hosting environment: Development
+2026-12-08 15:41:26.554 +05:30 [INF] Content root path: D:\Demo_Project\Demo_Project\StudentApi
+2026-12-08 15:43:20.627 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.html - null null
+2026-12-08 15:43:20.811 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.html - 304 null null 183.6289ms
+2026-12-08 15:43:20.846 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui.css - null null
+2026-12-08 15:43:20.846 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-08 15:43:20.848 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.css - null null
+2026-12-08 15:43:20.848 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-bundle.js - null null
+2026-12-08 15:43:20.848 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-08 15:43:20.848 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.js - null null
+2026-12-08 15:43:20.858 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 11.3013ms
+2026-12-08 15:43:20.868 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui.css - 304 null null 22.1574ms
+2026-12-08 15:43:20.868 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.css - 304 null null 20.4698ms
+2026-12-08 15:43:20.868 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-standalone-preset.js - 304 null null 20.1367ms
+2026-12-08 15:43:20.878 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.js - 304 null null 29.6455ms
+2026-12-08 15:43:20.887 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/_vs/browserLink - null null
+2026-12-08 15:43:20.892 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-bundle.js - 304 null null 43.8683ms
+2026-12-08 15:43:20.944 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 56.7355ms
+2026-12-08 15:43:20.993 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - null null
+2026-12-08 15:43:21.002 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.5919ms
+2026-12-08 15:44:01.386 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/api/Students/test-error - null null
+2026-12-08 15:44:01.392 +05:30 [INF] Executing endpoint 'StudentApi.Controllers.StudentsController.TestError (StudentApi)'
+2026-12-08 15:44:01.414 +05:30 [INF] Route matched with {action = "TestError", controller = "Students"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult TestError() on controller StudentApi.Controllers.StudentsController (StudentApi).
+2026-12-08 15:44:01.417 +05:30 [ERR] An unexpected test error occurred.
+System.InvalidOperationException: This is a simulated test exception.
+   at StudentApi.Controllers.StudentsController.TestError() in D:\Demo_Project\Demo_Project\StudentApi\Controllers\StudentsController.cs:line 89
+2026-12-08 15:44:01.441 +05:30 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-08 15:44:01.449 +05:30 [INF] Executed action StudentApi.Controllers.StudentsController.TestError (StudentApi) in 27.8928ms
+2026-12-08 15:44:01.450 +05:30 [INF] Executed endpoint 'StudentApi.Controllers.StudentsController.TestError (StudentApi)'
+2026-12-08 15:44:01.452 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/api/Students/test-error - 500 null text/plain; charset=utf-8 66.1095ms
+2026-12-08 15:47:26.316 +05:30 [INF] Application is shutting down...
+2026-12-08 15:51:58.555 +05:30 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert
+2026-12-08 15:51:58.623 +05:30 [INF] Now listening on: https://localhost:7135
+2026-12-08 15:51:58.626 +05:30 [INF] Now listening on: http://localhost:5128
+2026-12-08 15:51:58.696 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 15:51:58.697 +05:30 [INF] Hosting environment: Development
+2026-12-08 15:51:58.698 +05:30 [INF] Content root path: D:\Demo_Project\Demo_Project\StudentApi
+2026-12-08 15:52:11.710 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.html - null null
+2026-12-08 15:52:11.890 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.html - 304 null null 182.607ms
+2026-12-08 15:52:11.898 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-bundle.js - null null
+2026-12-08 15:52:11.898 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui.css - null null
+2026-12-08 15:52:11.898 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.css - null null
+2026-12-08 15:52:11.913 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.css - 304 null null 14.5809ms
+2026-12-08 15:52:11.914 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui.css - 304 null null 16.2202ms
+2026-12-08 15:52:11.925 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/index.js - null null
+2026-12-08 15:52:11.926 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-08 15:52:11.928 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/index.js - 304 null null 3.2323ms
+2026-12-08 15:52:11.932 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-bundle.js - 304 null null 33.6304ms
+2026-12-08 15:52:11.932 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/swagger-ui-standalone-preset.js - 304 null null 6.0551ms
+2026-12-08 15:52:11.933 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-08 15:52:11.943 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/_vs/browserLink - null null
+2026-12-08 15:52:11.948 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/_framework/aspnetcore-browser-refresh.js - 200 14925 application/javascript; charset=utf-8 14.8839ms
+2026-12-08 15:52:11.988 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.9654ms
+2026-12-08 15:52:12.069 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - null null
+2026-12-08 15:52:12.075 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5128/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.2635ms
